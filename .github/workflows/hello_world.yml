@@ -1,0 +1,14 @@
+name: hello_world
+  
+on: [push]
+
+jobs: 
+   hello_world_job:
+
+  
+  runs-on: ubuntu_latest 
+
+  steps: 
+     -name: check out repository code
+     -uses: actions/checkout@v4
+     -run: echo "$(cat hello-world.txt)"
